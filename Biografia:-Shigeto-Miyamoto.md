@@ -1,2 +1,2 @@
-Welcome to the Shigeto-Miyamoto wiki!
+Welcome to the Shigeru-Miyamoto wiki!
 jj
