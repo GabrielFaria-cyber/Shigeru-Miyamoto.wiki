@@ -1,14 +1,27 @@
-Shigeru Miyamoto nasceu em 16 de novembro de 1952 na cidade japonesa de Sonobe. É o segundo filho do casal Lijake Miyamoto e Hinako Aruha. Desde pequeno gostava de desenhar, pintar e explorar as áreas próximas de sua casa. Mais tarde, inclusive, ele confessou ter baseado grande parte do jogo The Legend of Zelda em explorações que empreendia na infância em cavernas da região. Outra de suas inspirações para games veio do cão de um vizinho, que ficava sempre preso a uma corrente e o amedrontava particularmente: daí surgiu a ideia para o Chain Chomp
+## _Quem é Shigeru Miyamoto?_
 
-Miyamoto inscreveu-se na Academia de Artes Industriais e Manuais Kanazawa Munice em 1970 e, mesmo que afirmando que os estudos não estavam em primeiro lugar se formou cinco anos depois. Com o diploma de arquitetura em mãos, Shigeru conseguiu uma entrevista com um amigo de seu pai, Hiroshi Yamauchi, o presidente da Nintendo na época, que o contratou como artista e o colocou como um aprendiz no departamento de planejamento. Passou um bom tempo criando o exterior de máquinas de arcades, até começar a criar personagens, coisa que não pararia mais de fazer.
+Shigeru Miyamoto, nasceu em 16 de novembro de 1952 na cidade japonesa de Sonobe, Kyoto. É um designer, produtor e diretor de videogames, reconhecido como uma das figuras mais influentes na indústria dos jogos eletrônicos. Ele é conhecido por ser o criador de algumas das franquias mais icônicas da Nintendo, como Super Mario, The Legend of Zelda, Donkey Kong e Pikmin.
 
-Em 1980, Hiroshi Yamauchi lançou Radar Scope, arcade que foi desenhado por Miyamoto. A NOA (Nintendo of America) havia solicitado três mil unidades da máquina, com o grande fracasso do videogame ficaram até duas mil unidades do produto estocados. Yamauchi não teve mais prejuízos e decidiu manter as cabines, optando por mudar o jogo. O presidente deu ao novato Shigeru Miyamoto a tarefa de consertar a situação nos Estados Unidose criar um novo game, que com sorte levaria a empresa ao sucesso.
+## _A infância que inspirou os clássicos_
 
-Miyamoto afirmou que o Radar Scope era muito ultrapassado e viu a necessidade de ir atrás de mais informações de programação, hardware e eletrônicos. A partir do acontecido decidiu trabalhar em um jogo usando o personagem Popeye, porém teve problemas com direitos autorais e partiu para outra ideia. Uma ideia que revolucionária os videogames e marcaria personagens na história, logo em substituição da ideia de Popeye criou Donkey Kong, um [jogo de plataforma onde JumpMan (nome provisório de Mario) tinha que salvar sua namorada Pauline das mãos de Donkey Kong.
+Ele é o segundo filho do casal Lijake Miyamoto e Hinako Aruha. Desde pequeno gostava de desenhar, pintar e por viver em uma cidade tipicamente rural Shigeru explorava as áreas próximas de sua casa. Mais tarde, em uma entrevista, ele confessou ter baseado grande parte do jogo "The Legend of Zelda" em explorações nas cavernas da região. Uma outra inspiração de infância curiosa foi a para o "chain chomp", monstro presente em Super Mario Bros. Segundo o mesmo, sua inspiração foi a de um cão da casa vizinha do qual ele tinha medo e que vivia sempre acorrentado. 
+
+## _Formação e Entrada na Nintendo_
+
+Sua aptidão para as artes o fez entrar na Academia de Artes Industriais e Manuais Kanazawa Munice em 1970 e, mesmo que afirmando que os estudos não estavam em primeiro lugar se formou cinco anos depois. Mesmo com o diploma em mãos, Shigeru não conseguia emprego na área, sua primeira oportunidade veio quando seu pai arranjou uma entrevista com Hiroshi Yamauchi, o presidente da Nintendo na época, que o contratou como artista e o colocou como um aprendiz no departamento de planejamento. Passando um bom tempo criando o exterior de máquinas de arcades, até começar a criar personagens, coisa que não pararia mais de fazer.
+
+## _O Primeiro Sucesso de Miyamoto_
+
+Em 1979, A Nintendo lançou Radar Scope, arcade desenhado por Miyamoto. A NOA (Nintendo of America) havia solicitado três mil unidades da máquina, mas por  diversos problemas o jogo foi grande fracasso deixando até duas mil unidades do produto estocados. 
+Minoru Arakawa (presidente da NOA), pediu a Yamauchi um novo jogo, para evitar o prejuízo com as maquinas paradas. O presidente então pediu para os funcionários ideias de um jogo que pudesse ser utilizado em Arcade. E novato Shigeru Miyamoto trouxe a proposta que mais agradou. Trabalhando sob a supervisão de Gunpei Yokoi (Criador do GameBoy) eles levariam a Nintendo a outro patamar.
+
+Miyamoto afirmou que o Radar Scope era muito ultrapassado e viu a necessidade de ir atrás de mais informações de programação, hardware e eletrônicos. A partir do acontecido decidiu trabalhar em um jogo usando o personagem Popeye, porém teve problemas com direitos autorais e partiu para outra ideia. Uma ideia que revolucionária os videogames e marcaria personagens na história, logo em substituição da ideia de Popeye criou Donkey Kong (1981), um jogo de plataforma onde JumpMan (nome provisório de Mario) tinha que salvar sua namorada Pauline das mãos de Donkey Kong.
 
 Com o sucesso, Miyamoto foi escalado para produzir as sequências Donkey Kong Jr e Donkey Kong 3 e a participar de outras produções como Excitebike e Devil World.
 
-O próximo grande game seria Mario Bros, no qual utilizaria Jumpman, trocando o nome para Mario e dando-lhe um irmão chamado Luigi. Yokoi convenceu Miyamoto a usar habilidades especiais para o personagem e a possibilidade de pular grandes alturas sem se ferir, o que levou a alterar alguns aspectos do jogo.
+## _Mario e Zelda: os dois maiores sucessos de Shigeru Miyamoto_
+
+O próximo grande jogo seria Mario Bros (1983), no qual utilizaria Jumpman, trocando o nome para Mario e dando-lhe um irmão chamado Luigi. 
 
 Depois de Mario Bros. Miyamoto trabalhou em diversos games, como Ice Climber e Kid Icarus ao lado de Yokoi. Ele produziu outro game do Mario, chamado Super Mario Bros e começou a trabalhar em um novo, chamado The Legend of Zelda.
 
@@ -17,3 +30,5 @@ Zelda foi um grande sucesso entre os jogadores de action RPGs, sendo o primeiro 
 Novos games vão sendo criados até que em 1996, Super Mario, até então um personagem de sprite 2D, ganha pela primeira vez um jogo totalmente em 3D, com um vasto mundo a ser explorado. Era lançado então o Super Mario 64 para o Nintendo 64, novo console de 64 bits da Nintendo.
 
 Mario Kart 64, Star Fox 64, Yoshi's Story, 1080° Snowboarding e F-Zero X foram alguns dos jogos desenvolvidos para o novo console, até que em 1998 surge o que para muitos é considerado como o melhor jogo de videogame já feito até hoje: The Legend of Zelda: Ocarina of Time. Nesta versão do game, Shigeru e seus colaboradores conseguem fazer uma transição de Hyrule e de seus personagens do 2D para o 3D.
+
+https://abra.com.br/artigos/shigeru-miyamoto-o-genio-por-tras-de-super-mario-e-zelda/
