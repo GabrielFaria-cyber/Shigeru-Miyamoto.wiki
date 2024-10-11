@@ -23,6 +23,8 @@ Com o sucesso, Miyamoto foi escalado para produzir as sequências Donkey Kong Jr
 
 O próximo grande jogo seria Mario Bros (1983), no qual utilizaria Jumpman, trocando o nome para Mario e dando-lhe um irmão chamado Luigi. 
 
+Após a chega
+
 Depois de Mario Bros. Miyamoto trabalhou em diversos games, como Ice Climber e Kid Icarus ao lado de Yokoi. Ele produziu outro game do Mario, chamado Super Mario Bros e começou a trabalhar em um novo, chamado The Legend of Zelda.
 
 Zelda foi um grande sucesso entre os jogadores de action RPGs, sendo o primeiro título da "nova geração de consoles" a vender mais de um milhão de unidades nos Estados Unidos. Os primeiros jogos da série foram lançados para o Nintendo e Game Boy, saindo na próxima geração para o Super Nintendo The Legend of Zelda: A Link to the Past.
