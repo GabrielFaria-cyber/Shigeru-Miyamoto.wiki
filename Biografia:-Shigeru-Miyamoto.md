@@ -23,11 +23,16 @@ Com o sucesso, Miyamoto foi escalado para produzir as sequências Donkey Kong Jr
 
 O próximo grande jogo seria Mario Bros (1983), no qual utilizaria Jumpman, trocando o nome para Mario e dando-lhe um irmão chamado Luigi. 
 
-Após a chega
+Depois de Mario Bros. Miyamoto trabalhou em diversos games, como Ice Climber e Kid Icarus ao lado de Yokoi.
 
-Depois de Mario Bros. Miyamoto trabalhou em diversos games, como Ice Climber e Kid Icarus ao lado de Yokoi. Ele produziu outro game do Mario, chamado Super Mario Bros e começou a trabalhar em um novo, chamado The Legend of Zelda.
+Após a chegada do Famicon, também chamado de NES (Nintendo Entertainment System). Miyamoto trouxe Super Mario Bros. Ele inovava por conta com um foco maior na gameplay, incomum aos jogos da época.
 
-Zelda foi um grande sucesso entre os jogadores de action RPGs, sendo o primeiro título da "nova geração de consoles" a vender mais de um milhão de unidades nos Estados Unidos. Os primeiros jogos da série foram lançados para o Nintendo e Game Boy, saindo na próxima geração para o Super Nintendo The Legend of Zelda: A Link to the Past.
+Zelda foi um grande sucesso entre os jogadores de action RPGs, sendo o primeiro título da "nova geração de consoles" a vender mais de um milhão de unidades nos Estados Unidos. Além disso, ele tinha um sistema de jogo revolucionário para a época, pois trazia uma história não-linear, em que o jogador tinha de explorar os lugares, resolver quebra-cabeças e ainda dependia de estratégias para vencer os chefões.
+Os primeiros jogos da série foram lançados para o Nintendo e Game Boy, saindo na próxima geração para o Super Nintendo The Legend of Zelda: A Link to the Past.
+
+Essa experiência de Zelda, ele destaca as memórias de infância, em que sempre tinha a emoção de uma nova descoberta. Esses jogos e suas narrativas mais elaborados atendiam em cheio a um novo público, que esperava títulos que oferecessem algo mais que apenas acúmulo de pontos. Ele também trabalhou em duas continuações para o NES: Zelda II: The Adventure of Link e Super Mario Bros 2, ambos de 1987. 
+
+## _Sucesso de Shigeru Miyamoto na Nintendo_
 
 Novos games vão sendo criados até que em 1996, Super Mario, até então um personagem de sprite 2D, ganha pela primeira vez um jogo totalmente em 3D, com um vasto mundo a ser explorado. Era lançado então o Super Mario 64 para o Nintendo 64, novo console de 64 bits da Nintendo.
 
