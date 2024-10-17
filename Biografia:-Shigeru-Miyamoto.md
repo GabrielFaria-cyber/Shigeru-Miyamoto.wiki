@@ -38,6 +38,9 @@ Novos games vão sendo criados até que em 1996, Super Mario, até então um per
 
 Mario Kart 64, Star Fox 64, Yoshi's Story, 1080° Snowboarding e F-Zero X foram alguns dos jogos desenvolvidos para o novo console, até que em 1998 surge o que para muitos é considerado como o melhor jogo de videogame já feito até hoje: The Legend of Zelda: Ocarina of Time. Nesta versão do game, Shigeru e seus colaboradores conseguem fazer uma transição de Hyrule e de seus personagens do 2D para o 3D.
 
+
+### Referencias 
+
 https://abra.com.br/artigos/shigeru-miyamoto-o-genio-por-tras-de-super-mario-e-zelda/
 
 https://canaltech.com.br/celebridade/shigeru-miyamoto/
