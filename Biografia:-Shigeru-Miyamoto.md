@@ -41,3 +41,5 @@ Mario Kart 64, Star Fox 64, Yoshi's Story, 1080° Snowboarding e F-Zero X foram 
 https://abra.com.br/artigos/shigeru-miyamoto-o-genio-por-tras-de-super-mario-e-zelda/
 
 https://canaltech.com.br/celebridade/shigeru-miyamoto/
+
+https://www.youtube.com/watch?v=rW6EyQhgjXc
