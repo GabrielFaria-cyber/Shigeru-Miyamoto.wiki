@@ -6,4 +6,4 @@
 - (5) Carousel
 - (6) CustomScrollView
 ## Tela Inicial
-![2](https://github.com/user-attachments/assets/4eebe7c1-c800-4849-9bcb-8e527d86d4e5)
+<p align="center"> <img width="500"src="https://github.com/user-attachments/assets/9b4da919-985a-4888-b5d1-3e95f82c8ee2">
