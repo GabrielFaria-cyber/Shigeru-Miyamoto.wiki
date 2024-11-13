@@ -1,4 +1,6 @@
-# _Lista inicio_
+# Main.Dart
+
+## _Lista inicio_
 ### É uma lista de atributos, onde cada atributo está associado a um botão na tela inicial. Cada botão tem:
 
 * _titulo:_ o caminho para uma imagem do título (usado apenas no primeiro item).
@@ -17,17 +19,17 @@
 
 ***
 
-# _Função main:_ 
+## _Função main:_ 
 É o ponto de entrada do app, chamando MyApp, o widget principal.
 
-# _Classe MyApp:_ 
+## _Classe MyApp:_ 
 Define o app e configura a página inicial (MyHomePage).
 
 ![image](https://github.com/user-attachments/assets/76132c14-8f95-41fa-ad65-42dc7542004e)
 
 ***
 
-# _Classe MyHomePage_
+## _Classe MyHomePage_
 
 * _Scaffold:_ é responsável por criar um layout básico para a interface de usuário do aplicativo, nesse caso com uma cor de fundo escura.
 
