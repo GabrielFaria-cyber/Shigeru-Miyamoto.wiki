@@ -125,5 +125,26 @@ titulo principal da biografia ou da Nintendo no topo.
 ![image](https://github.com/user-attachments/assets/206bbc8f-bc47-4444-9277-bb006167753a)
 ![image](https://github.com/user-attachments/assets/8ccd4651-4d12-4713-b8a8-eb448ca9622b)
 
+***
 
+# Conteudo.Dart
 
+Esse código define a classe Conteudo, que serve como um modelo para cada parte da biografia e da página Nintendo de Shigeru Miyamoto no app.
+
+Atributos da Classe Conteudo:
+
+* _titulo (opcional):_ Título principal da seção.
+
+* _imagem:_ Caminho para a imagem principal da seção.
+
+* _imagem2(opcional):_  Caminho para uma segunda imagem adicional.
+
+* _descricao:_ Descrição ou texto da seção.
+
+* _corFundo (opcional):_  Cor ou imagem de fundo da seção.
+
+* _arredondamento:_ Grau de arredondamento dos cantos da imagem principal.
+
+* _subtitulo (opcional):_ Subtítulo para a seção.
+
+![image](https://github.com/user-attachments/assets/982ebbd3-5583-4f61-99cf-32c1f40ba2af)
