@@ -5,7 +5,7 @@
 ### Descrição do Diagrama de classe:
 
 ### Classe Início: 
-Essa classe representa a interface inicial que o usuário vê ao abrir o aplicativo. Ela é responsável por exibir três botões principais, que oferecem navegação para diferentes partes do app.
+Essa classe representa a interface inicial que o usuário vê ao abrir o aplicativo. 
 
 ### Classe Contudo:
 Essa classe retrata todo o conteúdo sobre o Shigeru Miyamoto. Ela engloba o material das telas Biografia e Nintendo, que conta sobre a história do miyamoto e seu envolvimento com a empresa Nintendo.
