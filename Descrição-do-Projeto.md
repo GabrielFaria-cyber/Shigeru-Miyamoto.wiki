@@ -108,6 +108,8 @@ As telas Biografia e Nintendo possuem as mesmas propriedades no aplicativo, most
 
 ![image](https://github.com/user-attachments/assets/66b4db9b-b8cb-4e06-8760-ec97ce37af27)
 
+***
+
 ## Estrutura do Conteúdo
 
 titulo principal da biografia ou da Nintendo no topo.
@@ -125,6 +127,7 @@ titulo principal da biografia ou da Nintendo no topo.
 ![image](https://github.com/user-attachments/assets/206bbc8f-bc47-4444-9277-bb006167753a)
 ![image](https://github.com/user-attachments/assets/8ccd4651-4d12-4713-b8a8-eb448ca9622b)
 
+***
 ***
 
 # Conteudo.Dart
@@ -148,3 +151,64 @@ Atributos da Classe Conteudo:
 * _subtitulo (opcional):_ Subtítulo para a seção.
 
 ![image](https://github.com/user-attachments/assets/982ebbd3-5583-4f61-99cf-32c1f40ba2af)
+
+***
+***
+
+# TrabalhosPag.Dart
+
+Essa tela exibe um carrossel de informações sobre jogos famosos desenvolvidos por Shigeru Miyamoto, como Donkey Kong, Mario Bros e The Legend of Zelda.
+
+## _Lista de Trabalhos_
+### A lista trabalho contém três instâncias (card's) da classe Trabalho, cada uma representando um jogo. Cada card tem atributos como título, nome, imagem, descrição e uma imagem de fundo.
+
+![image](https://github.com/user-attachments/assets/bcf36c58-68f9-477b-9693-19103081a51f)
+
+***
+
+## _Estrutura da Tela_
+
+A classe Trabalhos é um widget do tipo StatelessWidget, ou seja, não armazena estado.
+
+* _Scaffold:_ é usado para estruturar a tela e definir o fundo, a barra superior (AppBar), e o corpo principal da tela.
+
+* _AppBar:_ um ícone personalizado (seta) é exibido no topo da tela. Com a função de retornar a tela inicial.
+
+* _Título:_ O título da tela (neste caso, "Jogos mais famosos") é exibido em um estilo específico, com uma fonte customizada.
+
+![image](https://github.com/user-attachments/assets/d6f4480d-29b1-49b8-b618-a92e098358a0)
+
+***
+
+# _Carrossel de Jogos_
+
+Foi o widget usado para melhor interação com o App, nesse caso foi usado para criar o carrossel de cartões. Esse carrossel permite que o usuário deslize pelos diferentes jogos. Ele também avança automaticamente entre os jogos a cada 10 segundos.
+
+![image](https://github.com/user-attachments/assets/63ad350a-368b-493c-a3c1-e361e17948c4)
+
+# _Cartões dos Jogos_
+
+Cada item do carrossel é um cartão personalizado que exibe uma imagem de fundo, o nome do jogo, uma imagem do jogo e uma descrição. A descrição e o nome do jogo são exibidos em um contêiner branco dentro do cartão para melhor contraste com o fundo.
+
+![image](https://github.com/user-attachments/assets/46a3c1d3-6666-4030-bed3-31125c982caa)
+![image](https://github.com/user-attachments/assets/de9b4f53-dd96-44fd-a98e-3821450e2c02)
+
+***
+***
+
+# Trabalho.Dart
+
+Este código define uma classe chamada Trabalho, que serve para organizar as informações sobre cada jogo mostrado no carrossel. Cada instância de Trabalho contêm:
+
+* _titulo:_ título opcional para o conjunto de jogos (usado apenas no primeiro item).
+
+* _nome:_ nome do jogo e ano de lançamento.
+
+* _imagem:_ caminho para a imagem do jogo.
+
+* _descrição:_ descrição do jogo.
+
+* _corFundo:_ caminho para a imagem de fundo do cartão.
+
+![image](https://github.com/user-attachments/assets/bc2490c0-a76a-476d-b800-5b269b0aeaf8)
+
